@@ -1,0 +1,22 @@
+# macOS
+.DS_Store
+
+# Claude
+.claude/
+CLAUDE.md
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.venv/
+
+# Data
+data/
+
+# Models
+*.safetensors
+
+# Plots
+plots/
