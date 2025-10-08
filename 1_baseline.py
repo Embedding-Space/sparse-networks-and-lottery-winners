@@ -185,7 +185,7 @@ def main():
 
     # Train model
     print("\nTraining model...")
-    train_to_target(model, train_loader, test_loader, device, target_accuracy=80.0, max_epochs=10)
+    train_to_target(model, train_loader, test_loader, device, target_accuracy=85.0, max_epochs=10)
 
     # Save trained state
     print("\nSaving trained model state...")
